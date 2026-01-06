@@ -17,6 +17,7 @@ monthly charges, tenure, subscribed services, and demographic information.
 - Compare multiple models and select the most suitable one based on business impact
 
 ## Project Structure
+```text
 Customer-Churn-Prediction/
 │
 ├── notebooks/
@@ -26,7 +27,7 @@ Customer-Churn-Prediction/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+```
 
 ## Methodology
 - Data cleaning and preprocessing
@@ -66,3 +67,4 @@ The improved Logistic Regression model was selected as the final model due to:
 ## Conclusion
 This project demonstrates an end-to-end machine learning workflow with a strong focus on practical,
 business-driven decision making.
+
